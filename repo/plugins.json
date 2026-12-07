@@ -1,726 +1,507 @@
+
 [
   {
     "iconUrl": "https://pbs.twimg.com/profile_images/1555882172178907136/jismNIAg_400x400.jpg",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 53774,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime"],
     "version": 5,
     "internalName": "ShabakatyCinemana",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/ShabakatyCinemana.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/ShabakatyCinemana.cs3",
     "name": "Shabakaty Cinemana"
   },
   {
     "iconUrl": "https://cinema.albox.co/_next/image?url=%2Ficons%2Fapple-touch-icon.png&w=96&q=75",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 28643,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "Cartoon"],
     "version": 2,
     "internalName": "CinemaBox",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/CinemaBox.cs3",
     "name": "Cinema Box"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/MeowTv.png",
+    "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icons/MeowTv.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 25396,
     "status": 1,
     "language": "en",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "Cartoon"],
     "version": 4,
     "internalName": "MeowTv",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MeowTv.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/MeowTv.cs3",
     "name": "MeowTV"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwTnAJOvyri3uHzHxjkEdlaBBKs8MAvIuJtFmCoo9u5qYiuFpHZjcl6tDi&s=10",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 30375,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Movie"],
     "version": 1,
     "internalName": "Krmzy",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Krmzy.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Krmzy.cs3",
     "name": "قرمزي"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/Abodabodd/Oldarabrepo/refs/heads/main/img/anime_witcher_round_icon.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 34547,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Anime"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Anime"],
     "version": 3,
     "internalName": "Animewitcher",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Animewitcher.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Animewitcher.cs3",
     "name": "AnimeWitcher"
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/45Zr4KXlCZ6N3wAMKa8xPvZ0u-x27a78QRW4l7FRxaegfBQ6qAocdXU8l9QYb5EpM3vSUpDU3yHMQCNzpSXBWw",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 36313,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AnimeMovie"],
     "version": 4,
     "internalName": "CinemaPlus",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaPlus.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/CinemaPlus.cs3",
     "name": "Cinema Plus"
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/kuFOkLUbmgW0_XMmdMSFvHAvxpzOLbn2OrvYATSnCusFyNgQp76UAW5hyWfGA4Oqo2u8IjQujmNkbncMf0avNYw=w480-h960-rw",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 27725,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Anime",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Movie", "Anime", "Cartoon"],
     "version": 7,
     "internalName": "CartoonDub",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CartoonDub.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/CartoonDub.cs3",
     "name": "كرتون مدبلج"
   },
   {
     "iconUrl": "https://cima-cloud.com/images/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 45258,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AnimeMovie"],
     "version": 2,
     "internalName": "CimaCloud",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CimaCloud.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/CimaCloud.cs3",
     "name": "Cima Cloud"
   },
   {
     "iconUrl": "https://img.utdstc.com/icon/dc7/59a/dc759aeb96e27c35acb29d74236106db8181ee6c6730c67002d710f1e54c2a1d:200",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 92416,
     "status": 1,
     "language": "hi",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 52,
     "internalName": "MovieBoxProvider",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MovieBoxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/MovieBoxProvider.cs3",
     "name": "MovieBox"
   },
   {
     "iconUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kgVTM6DJtx3tcS4gkPOOPnwFXKNhsrFyMRigWOlWomuQ=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 53231,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AsianDrama"],
     "version": 1,
     "internalName": "Egydead",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Egydead.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Egydead.cs3",
     "name": "EgyDead"
   },
   {
     "iconUrl": "https://images.anime3rb.com/favicon/apple-touch-icon.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 29822,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Anime"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Anime"],
     "version": 1,
     "internalName": "Anim3rb",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Anim3rb.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Anim3rb.cs3",
     "name": "Anime3rb"
   },
   {
     "iconUrl": "https://yt3.googleusercontent.com/mBIIR5cqQC4Y-o7HaxbkJfs305X6tbHLSNPk6MRMCDJsH8xP0SfGhK-CBDpSmH95wSff9z99sg=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 28532,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Anime",
-      "Movie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Anime", "Movie"],
     "version": 1,
     "internalName": "Anime-Phoenix",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Anime-Phoenix.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Anime-Phoenix.cs3",
     "name": "Anime Phoenix"
   },
   {
     "iconUrl": "https://web8.topcinema.cam/wp-content/uploads/2023/05/cropped-icon-32x32.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 28642,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 1,
     "internalName": "Topcinema",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Topcinema.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Topcinema.cs3",
     "name": "Top Cinema"
   },
   {
     "iconUrl": "https://stardima.app/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 56581,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Cartoon",
-      "AnimeMovie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "Cartoon", "AnimeMovie"],
     "version": 15,
     "internalName": "StarDima",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/StarDima.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/StarDima.cs3",
     "name": "ستارديما"
   },
   {
     "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 24530,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Live",
-      "Movie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Live", "Movie"],
     "version": 1,
     "internalName": "Yacintv",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Yacintv.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Yacintv.cs3",
     "name": "Yacine TV"
   },
   {
     "iconUrl": "https://logo.twoapistack.work/img/topics/hot_now.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 27805,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Live"],
     "version": 1,
     "internalName": "OhLive",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/OhLive.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/OhLive.cs3",
     "name": "OhLIVE"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/Vodu.png",
+    "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icons/Vodu.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 27007,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 2,
     "internalName": "Vodu",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Vodu.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Vodu.cs3",
     "name": "VODU"
   },
   {
-    "iconUrl": "https://imgs.search.brave.com/HEQ0yh4UMc8dkTZOs7RRAz7s0pOVz2QlPCK5IZPWQvI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGRiZTMwOWQw/YmFkMjg2NGM0YmE0/MWNiMzYzMzhjZmVk/Nzc4MTNkZTRkYjg3/ODU1MTM5NDM3Yjlh/NmMzZDNjMS9hbmlt/ZS1zbGF5ZXIubmV0/Lw",
+    "iconUrl": "https://imgs.search.brave.com/HEQ0yh4UMc8dkTZOs7RRAz7s0pOVz2QlPCK5IZPWQvI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGRiZTMwOWQw/YmFkMjg2NGM0YmE0/MWNiMzYzMzhjZmVkNzc4MTNkZTRkYjg3ODU1MTM5NDM3YjlhNmMzZDNjMS9hbmltZS1zbGF5ZXIubmV0Lw",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 29381,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Anime",
-      "Movie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Anime", "Movie"],
     "version": 3,
     "internalName": "AnimeSlayer",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeSlayer.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/AnimeSlayer.cs3",
     "name": "أنمي سلاير"
   },
   {
-    "iconUrl": "https://imgs.search.brave.com/2yK7USwCO2MiQEiKCHFGOeQ4xzP3W1tf7-sgiiu-irc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMDM4ZTE3ZDUw/YTQ3ZTkzNDBlZWQ5/YWU4MDU4OWY0YjM4/NDI1OTk1OGYwNDVk/YWZiNThhYjFiOGI0/MTlhY2UwYi9hcmFi/c2VlZC5jb2xsZWdl/Lw",
+    "iconUrl": "https://imgs.search.brave.com/2yK7USwCO2MiQEiKCHFGOeQ4xzP3W1tf7-sgiiu-irc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMDM4ZTE3ZDUw/YTQ3ZTkzNDBlZWQ5YWU4MDU4OWY0YjM4NDI1OTk1OGYwNDVkYWZiNThhYjFiOGI0MTlhY2UwYi9hcmFic2VlZC5jb2xsZWdlLw",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 18068,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AsianDrama"],
     "version": 3,
     "internalName": "ArabSeed",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/ArabSeed.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/ArabSeed.cs3",
     "name": "عرب سيد"
   },
   {
     "iconUrl": null,
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 34478,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime"],
     "version": 3,
     "internalName": "Wecima",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Wecima.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Wecima.cs3",
     "name": "Wecima"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/OscarTv.png",
+    "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icons/OscarTv.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 39104,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "TvChannel"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "TvChannel"],
     "version": 3,
     "internalName": "OscarTv",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/OscarTv.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/OscarTv.cs3",
     "name": "Oscar TV"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03aoQBNDy_Hkm5MUGGvluPvK7To7BdGiSnzQn7WJ3fQ&s=10",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 52683,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["TvSeries", "Movie"],
     "version": 3,
     "internalName": "Faselhd",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Faselhd.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Faselhd.cs3",
     "name": "FaselHD"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxoF3lscri32oVf0iQlhbjFEoUn2xg3OmQIx4wYdDmqw&s",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 44729,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AsianDrama"],
     "version": 1,
     "internalName": "MyCimaProvider",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MyCimaProvider.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/MyCimaProvider.cs3",
     "name": "MyCima"
   },
   {
     "iconUrl": "https://aflaam.com/style/assets/images/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 15153,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 1,
     "internalName": "Aflaam",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Aflaam.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Aflaam.cs3",
     "name": "Aflaam"
   },
   {
     "iconUrl": "https://3esk.onl/wp-content/uploads/2021/01/3isk-logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 31989,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 1,
     "internalName": "3isk",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/3isk.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/3isk.cs3",
     "name": "قصة عشق"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2vuGLv4zY3XpoN2jza2unCQ95xFfypfe-h3k3xteMbGxl7taw-ziXyNg&s=10",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 27801,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 3,
     "internalName": "Akwam",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Akwam.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Akwam.cs3",
     "name": "Akwam"
   },
   {
     "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 14240,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 1,
     "internalName": "Alooytv",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Alooytv.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Alooytv.cs3",
     "name": "AlooyTv"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/VioLa.png",
+    "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icons/VioLa.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 32236,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 2,
     "internalName": "VioLa",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/VioLa.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/VioLa.cs3",
     "name": "Vio-La"
   },
   {
     "iconUrl": null,
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 19355,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 1,
     "internalName": "Cee",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Cee.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Cee.cs3",
     "name": "Cee"
   },
   {
     "iconUrl": null,
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 1934385,
     "status": 1,
     "language": "en",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 687,
     "internalName": "StreamPlay",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/StreamPlay.cs3",
     "name": "StreamPlay"
   },
   {
     "iconUrl": "https://www.anime-day.com/favicon.ico",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 3291884,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Anime",
-      "TvSeries",
-      "Movie",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Anime", "TvSeries", "Movie", "Cartoon"],
     "version": 25,
     "internalName": "AnimeDay",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeDay.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/AnimeDay.cs3",
     "name": "أنمي داي"
   },
   {
     "iconUrl": "https://www.anime-rift.com/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 56335,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA",
-      "TvSeries",
-      "Movie",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Anime", "AnimeMovie", "OVA", "TvSeries", "Movie", "Cartoon"],
     "version": 4,
     "internalName": "AnimeRift",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeRift.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/AnimeRift.cs3",
     "name": "أنمي رِفت (AnimeRift)"
   },
   {
     "iconUrl": "https://witanime.site/favicon.ico",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 166810,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA",
-      "TvSeries",
-      "Movie",
-      "Cartoon"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Anime", "AnimeMovie", "OVA", "TvSeries", "Movie", "Cartoon"],
     "version": 23,
     "internalName": "WitAnime",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/WitAnime.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/WitAnime.cs3",
     "name": "ويت أنمي (WitAnime)"
   },
   {
     "iconUrl": "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/DramaWorld.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 45586,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries"],
     "version": 3,
     "internalName": "DramaWorld",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/DramaWorld.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/DramaWorld.cs3",
     "name": "DramaWorld"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/Egywatch.png",
+    "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icons/Egywatch.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 45648,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "Live"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "AnimeMovie", "Live"],
     "version": 2,
     "internalName": "Egywatch",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Egywatch.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Egywatch.cs3",
     "name": "إيجي واتش"
   },
   {
     "iconUrl": "https://carateen.tv/assets/img/favicons/apple-touch-icon.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "repositoryUrl": "https://github.com/kararriyadh6/cs-ar",
     "fileSize": 24290,
     "status": 1,
     "language": "ar",
-    "authors": [
-      "mo7AmMeD64"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Cartoon",
-      "Live"
-    ],
+    "authors": ["mo7AmMeD64"],
+    "tvTypes": ["Movie", "TvSeries", "Anime", "Cartoon", "Live"],
     "version": 3,
     "internalName": "Carateen",
-    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Carateen.cs3",
+    "url": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/Carateen.cs3",
     "name": "كراتين"
   }
 ]
