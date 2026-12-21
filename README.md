@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/الإضافات-36-7c3aed?style=for-the-badge" alt="36 إضافة" />
-  <img src="https://img.shields.io/badge/الرمز_المختصر-iq66-e11d48?style=for-the-badge" alt="iq66" />
+  <img src="https://img.shields.io/badge/الرمز_المختصر-kar6-e11d48?style=for-the-badge" alt="kar6" />
   <img src="https://img.shields.io/github/stars/kararriyadh6/cs-ar?style=for-the-badge&color=f59e0b" alt="النجوم" />
   <img src="https://img.shields.io/github/last-commit/kararriyadh6/cs-ar?style=for-the-badge&color=059669" alt="آخر تحديث" />
 </p>
@@ -28,7 +28,7 @@
 <p>افتح كلاود ستريم، ثم <b>الإعدادات ← الإضافات ← إضافة مستودع</b>، واكتب الرمز المختصر:</p>
 
 ```text
-iq66
+kar6
 ```
 
 <p>أو الصق الرابط الكامل:</p>
@@ -37,7 +37,7 @@ iq66
 https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/repo.json
 ```
 
-<p>لمستخدمي التلفاز (Android TV) الرمز المختصر <code>iq66</code> أسهل بالريموت. وإذا ما فتح الرابط، غيّر الـ DNS من إعدادات كلاود ستريم ⚙️</p>
+<p>لمستخدمي التلفاز (Android TV) الرمز المختصر <code>kar6</code> أسهل بالريموت. وإذا ما فتح الرابط، غيّر الـ DNS من إعدادات كلاود ستريم ⚙️</p>
 
 <h2>🧩 الإضافات المتوفرة (36)</h2>
 
