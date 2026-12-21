@@ -1,0 +1,9 @@
+{
+  "name": "ليدي",
+  "description": "إضافات عربية لكلاود ستريم من ليدي",
+  "iconUrl": "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/icon-lady.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/kararriyadh6/cs-ar/main/repo/plugins.json"
+  ]
+}
